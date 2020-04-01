@@ -6,7 +6,14 @@ Si le projet vous intéresse, vous retrouverez ci-dessous un index reprenant une
 
 ## Apache2
 
+Sur cette page sont repris plusieurs liens utiles pour :
+
+* Installer Apache2 sous Ubuntu18.04 et configurer la connection HTTPS.
+* Configurer un proxy/reverse proxy avec Apache2
+
 ## API du site
+
+Vous pourrez retrouvez la liste de toutes les commandes de l'API du site, ainsi que la description ce celles-ci.
 
 ## Architecture du site
 
