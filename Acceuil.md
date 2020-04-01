@@ -6,6 +6,12 @@ Si le projet vous intéresse, vous retrouverez ci-dessous un index reprenant une
 
 ## Apache2
 
+## API du site
+
+## Architecture du site
+
+## Liens utiles
+
 ## Mariadb
 
 * Installation d'Apache et configuration HTTPS(Apache)
