@@ -17,15 +17,17 @@ Vous pourrez retrouvez la liste de toutes les commandes de l'API du site, ainsi 
 
 ## Architecture du site
 
+Dans cette section, vous pourrez retrouver la description en détails de l'architecture du site, ainsi que la description des différents fichiers important du site.
+
+A la fin de la page se trouvera aussi une liste des activités implémentées, avec les différents fichiers qui leur sont associés.
+
 ## Liens utiles
+
+Vous pourrez retrouver la liste des différents liens menant à :
+
+* Nos rapports
+* Notre clockify
 
 ## Mariadb
 
-* Installation d'Apache et configuration HTTPS(Apache)
-* Configuration d'un proxy avec Apache
-* Installation de Mariadb
-* Comment importer des images sur le site ?
-* Détails sur l'architecture du site web
-* API
-* Les liens vers les sites d'organisations et les rapports
-
+Vous pourrez retrouver, dans cette section, un guide d'installation de Mariadb, ainsi que la description des différents scripts de remplissage de notre site.  
