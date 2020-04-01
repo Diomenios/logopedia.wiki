@@ -21,6 +21,10 @@ Dans cette section, vous pourrez retrouver la description en détails de l'archi
 
 A la fin de la page se trouvera aussi une liste des activités implémentées, avec les différents fichiers qui leur sont associés.
 
+## Guide de déployement du site
+
+Vous pourrez retrouvez sur cette page un guide pour déployer le site web correctement.  Ainsi que diverses conseils. 
+
 ## Liens utiles
 
 Vous pourrez retrouver la liste des différents liens menant à :
