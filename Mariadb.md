@@ -1,5 +1,6 @@
 # introduction
 Pour pouvoir utilisé ce projet, il vous faut installer et configurer MariaDB, un système de gestion de base de données édité sous licence GPL.
+
 NB: il est important de ne pas oubliez de télécharger le git afin de pouvoir avoir les ressources dans la DB et ainsi terminer la dernière étape
 
 ## Installation et Configuration
