@@ -1,18 +1,20 @@
 # introduction
 Pour pouvoir utilisé ce projet, il vous faut installer et configurer Apache2, un serveur HTTP libre créé et maintenu au sein de la fondation Apache. 
 
+Si jamais vous souhaitez voir la version anglaise (originale) du tuto, cliquez [ici](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-18-04)
+
 NB: Il vous faut avoir installé Mariadb avant d'installer Apache2
 
 NB: Il vous faut aussi une machine qui tourne sur Linux.
 
 ## Installation et Configuration
 
-### Etape 1 (Installation)
--Création du certificat SSL
+### Etape 1 - Création du certificat SSL
+
 * sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt
 
--Configurer Apache pour utiliser SSL
 
+### Etape 2 - Configurer Apache pour qu'il utilise SSL
 
 -ensuite, copier/coller la configuration dans le fichier /etc/apache2/conf-available/ssl-params.conf:
 * sudo nano /etc/apache2/conf-available/ssl-params.conf
@@ -61,4 +63,66 @@ SSLSessionTickets Off
         </VirtualHost>
 </IfModule>
 ~~~~
-### Etape 2 (Configuration)
+-Passez le fichier hôte HTTP pour le rediriger vers de l'HTTPS
+* sudo nano /etc/apache2/sites-available/000-default.conf
+
+~~~~
+<VirtualHost *:80>
+        . . .
+
+        Redirect "/" "https://your_domain_or_IP/"
+
+        . . .
+</VirtualHost>
+~~~~
+### Etape 3 - Ajustement du pare-feu
+-Vérifiez que le pare-feu est actif avec les commandes:
+
+* sudo ufw app list
+* sudo ufw status
+
+-Afin de permettre le trafic en HTTPS:
+
+* sudo ufw allow 'Apache Full'
+* sudo ufw delete allow 'Apache'
+
+### Etape 4 - Activation des modifications dans Apache
+-Activation du module SSL et de mod_headers:
+* sudo a2enmod ssl
+* sudo a2enmod headers
+
+-Activation de l'hôte virtuel SSL:
+* sudo a2ensite default-ssl
+
+-Activation de ssl-params.conf que l'on a modifié plus tôt:
+* sudo a2enconf ssl-params
+
+-Vérification que tous les modules ont été activés:
+* sudo apache2ctl configtest
+
+Si tout fonctionne, le message suivant s'affichera:
+> AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.1.1. Set the 'ServerName' directive globally to suppress this message
+Syntax OK
+
+-Si le message de fin est 'Syntax OK', vous pouvez redémarrer Apache2:
+* sudo systemctl restart apache2
+
+### Passer à une redirection permanente
+
+-Aller dans le fichier de configuration du server:
+* sudo nano /etc/apache2/sites-available/000-default.conf
+
+-et modifier ces lignes:
+~~~~
+<VirtualHost *:80>
+        . . .
+
+        Redirect permanent "/" "https://your_domain_or_IP/"
+
+        . . .
+</VirtualHost>
+~~~~
+-Vérifier la configuration pour les erreurs de syntax puis redémarrer Apache2:
+
+* sudo apache2ctl configtest
+* sudo systemctl restart apache2
