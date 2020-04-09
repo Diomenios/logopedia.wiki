@@ -1,12 +1,10 @@
-# Liste des liens utiles 
-
-## Documentation
+# Documentation
 
 * Avantages d'une fusion Apache/NodeJS [ici](https://linuxtogether.org/configuring-reverse-proxy-for-node-using-apache-mod-proxy/)
 
 * Documentation MariaDB [ici](https://mariadb.com/kb/en/connector-nodejs-callback-api/)
 
-## Tutoriels
+# Tutoriels
 
 * Installation et configuration MariaDB [ici](https://linuxize.com/post/how-to-install-mariadb-on-ubuntu-18-04/)
 
