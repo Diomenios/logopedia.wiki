@@ -58,7 +58,7 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 ## /classes
 
-Permet de récupérer la liste de toutes les classes d'images existantes
+Permet de récupérer la liste de toutes les classes d'images existantes, ainsi que leur id.
 
 #### Paramètres :
 
@@ -98,3 +98,72 @@ Aucuns paramètres n'est demandé
 
 **Insérer une image**
 
+## /classe_images
+
+Permet de récupérer la liste complète des GUIDs des images appartenant à une classe à l'aide de l'id de la classe désirée.
+
+#### Paramètres :
+
+* **classe_id** : L'id de la classe pour laquelle on veut récupérer la liste d'images.
+
+#### Exemple d'utilisation :
+
+*https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant 
+
+**Insérer une image**
+
+## /select_difficulte
+
+Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'elle impose à l'exercice.
+
+#### Paramètres : 
+
+* **nombre_mots** :  Le nombre de mots impliqué par la difficulté.
+
+#### Exemple d'utilisation : 
+
+*https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant 
+
+**Insérer une image**
+
+## /select_classe
+
+Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
+
+#### Paramètres : 
+
+* **classe_id** : L'id de la classe dont on veut retrouver le nom.
+
+#### Exemple d'utilisation : 
+
+*https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant
+
+**Insérer une image**
+
+## /mots
+
+Permet de récupérer la liste des mots associés à un tyoe d'image.
+
+#### Paramètres : 
+
+* **type** : L'id du type pour lequel on veut récupérer les mots.
+
+#### Exemple d'utilisation : 
+
+*https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant
+
+**Insérer une image**
+
+## /somme_images
+
+Permet de récupérer la somme des images disponible pour une classe.
+
+#### Paramètres : 
+
+* **classe** : L'id de la classe dont on veut connaître le nombre d'images.  
+
+#### Exemple d'utilisation : 
+
+*https://51.178.41.115/api/somme_images?classe=1* renverra l'objet JSON suivant
+
+**Insérer une image**
