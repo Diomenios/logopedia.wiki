@@ -6,7 +6,7 @@ C'est simple, il suffit de taper l'url de l'api du site : **http://51.178.41.115
 
 # Liste des commandes disponibles 
 
-### /image_nom
+## /image_nom
 
 Permet de récupérer une image, à l'aide du nom d'origine de celle-ci.
 
@@ -18,7 +18,7 @@ Permet de récupérer une image, à l'aide du nom d'origine de celle-ci.
 
 *https://51.178.41.115/api/image_nom?nom=chat1.jpg* => renvoie dans le navigateur l'image nommée ***chat1.jpg***.
 
-### /image
+## /image
 
 Permet de récupérer une image, à l'aide de son GUID, le nom qu'il lui a été donné automatiquement lorsqu'elle a été importée sur le site.
 
@@ -30,7 +30,7 @@ Permet de récupérer une image, à l'aide de son GUID, le nom qu'il lui a été
 
 *https://51.178.41.115/api/image?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra l'image se trouvant dans le dossier ***public/images***, à savoir un magnifique chien.
 
-### /image_path
+## /image_path
 
 Permet de récupérer le chemin complet d'une image du site, à l'aide de son GUID.
 
@@ -42,7 +42,7 @@ Permet de récupérer le chemin complet d'une image du site, à l'aide de son GU
 
 *https://51.178.41.115/api/image_path?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra : /static/images/17098ad4-245b-5678-ac53-67c93eb378c3.jpg
 
-### /images
+## /images
 
 Permet de récupérer la liste complète des GUIDs des images appartenant à une classe.
 
@@ -56,7 +56,7 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 **Insérer une image**
 
-### /classes
+## /classes
 
 Permet de récupérer la liste de toutes les classes d'images existantes
 
@@ -70,7 +70,7 @@ Aucuns paramètres n'est demandé
 
 **Insérer une image**
 
-### /difficultes
+## /difficultes
 
 Permet de récupérer la liste de toutes les difficultés d'exercices existantes
 
@@ -84,7 +84,7 @@ Aucuns paramètres n'est demandé
 
 **Insérer une image**
 
-### /longueurs
+## /longueurs
 
 Permet de récupérer la liste de toutes les longueurs d'exercice existantes
 
