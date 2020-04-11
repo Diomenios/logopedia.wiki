@@ -7,7 +7,7 @@
 * [Image-nom](##/image_nom)
 * [Image-path](##/image_path)
 * [Longueurs](##/longueurs)
-* [Mots](##/mots)
+* [Mots](#/mots)
 * [Select-classe](##/select_classe)
 * [Select-difficulte](##/select_difficulte)
 * [Somme-images](##/somme_images)
