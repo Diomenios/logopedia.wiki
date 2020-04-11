@@ -1,23 +1,23 @@
 # Table des matières
 * [Classes](#classes)
-* [Classe-images](#/classe_images)
-* [Difficultes](#/difficultes)
-* [Image](#/image)
-* [Images](#/images)
-* [Image-nom](#/image_nom)
-* [Image-path](#/image_path)
-* [Longueurs](#/longueurs)
-* [Mots](#/mots)
-* [Select-classe](#/select_classe)
-* [Select-difficulte](#/select_difficulte)
-* [Somme-images](#/somme_images)
+* [Classe-images](#classe_images)
+* [Difficultes](#difficultes)
+* [Image](#image)
+* [Images](#images)
+* [Image-nom](#image_nom)
+* [Image-path](#image_path)
+* [Longueurs](#longueurs)
+* [Mots](#mots)
+* [Select-classe](#select_classe)
+* [Select-difficulte](#select_difficulte)
+* [Somme-images](#somme_images)
 # Comment utiliser l'API ?
 
-C'est simple, il suffit de taper l'url de l'api du site : **http://51.178.41.115/api**, puis d'ajouter la commande que vous désirez utiliser.
+C'est simple, il suffit de taper l'url de l'api du site : **http://51.178.41.115/api/**, puis d'ajouter la commande que vous désirez utiliser.
 
 # Liste des commandes disponibles
 
-## classes
+## /classes
 
 Permet de récupérer la liste de toutes les classes d'images existantes, ainsi que leur id.
 
