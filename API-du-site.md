@@ -54,7 +54,7 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 *https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant 
 
-**Insérer une image**
+![](file:///home/louis/Pictures/Screenshot_20200411_100935.png)
 
 ## /classes
 
