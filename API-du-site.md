@@ -17,7 +17,7 @@ C'est simple, il suffit de taper l'url de l'api du site : **http://51.178.41.115
 
 # Liste des commandes disponibles
 
-##/classes
+## /classes
 
 Permet de récupérer la liste de toutes les classes d'images existantes, ainsi que leur id.
 
@@ -31,7 +31,7 @@ La requête *https://51.178.41.115/api/classes* renverra l'objet JSON suivant :
 
 [[/images/classes.png|classes]]
 
-##/classe_images
+## /classe_images
 
 Permet de récupérer la liste complète des GUIDs des images appartenant à une classe à l'aide de l'id de la classe désirée.
 
@@ -45,7 +45,7 @@ La requête *https://51.178.41.115/api/classe_images?classe_id=1* renverra l'obj
 
 [[/images/images.png|images]]
 
-##/difficultes
+## /difficultes
 
 Permet de récupérer la liste de toutes les difficultés d'exercices existantes
 
@@ -59,7 +59,7 @@ La requête *https://51.178.41.115/api/difficultes* renverra l'objet JSON suivan
 
 [[/images/difficultes.png|difficultes]]
 
-##/image
+## /image
 
 Permet de récupérer une image, à l'aide de son GUID, le nom qu'il lui a été donné automatiquement lorsqu'elle a été importée sur le site.
 
@@ -71,7 +71,7 @@ Permet de récupérer une image, à l'aide de son GUID, le nom qu'il lui a été
 
 *https://51.178.41.115/api/image?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra l'image se trouvant dans le dossier ***public/images***, à savoir un magnifique chien.
 
-##/images
+## /images
 
 Permet de récupérer la liste complète des GUIDs des images appartenant à une classe.
 
@@ -85,7 +85,7 @@ La requête *https://51.178.41.115/api/images?classe=animaux* renverra l'objet J
  
 [[/images/images.png|images]]
 
-##/image_nom
+## /image_nom
 
 Permet de récupérer une image, à l'aide du nom d'origine de celle-ci.
 
@@ -97,7 +97,7 @@ Permet de récupérer une image, à l'aide du nom d'origine de celle-ci.
 
 *https://51.178.41.115/api/image_nom?nom=chat1.jpg* => renvoie dans le navigateur l'image nommée ***chat1.jpg***.
 
-##/image_path
+## /image_path
 
 Permet de récupérer le chemin complet d'une image du site, à l'aide de son GUID.
 
@@ -109,7 +109,7 @@ Permet de récupérer le chemin complet d'une image du site, à l'aide de son GU
 
 *https://51.178.41.115/api/image_path?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra : /static/images/17098ad4-245b-5678-ac53-67c93eb378c3.jpg
 
-##/longueurs
+## /longueurs
 
 Permet de récupérer la liste de toutes les longueurs d'exercice existantes
 
@@ -123,7 +123,7 @@ La requête *https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant 
 
 **Insérer une image**
 
-##<u>/mots</u>
+## <u>/mots</u>
 
 Permet de récupérer la liste des mots associés à un tyoe d'image.
 
@@ -137,7 +137,7 @@ La requête *https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivan
 
 [[/images/mots.png|mots]]
 
-##/select_classe
+## /select_classe
 
 Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
 
@@ -151,7 +151,7 @@ La requête *https://51.178.41.115/api/select_classe?classe_id=1* renverra l'obj
 
 [[/images/select_classe.png|select_classe]]
 
-##/select_difficulte
+## /select_difficulte
 
 Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'elle impose à l'exercice.
 
@@ -165,7 +165,7 @@ La requête *https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra
 
 [[/images/select_difficulte.png|select_difficulte]]
 
-##/somme_images
+## /somme_images
 
 Permet de récupérer la somme des images disponible pour une classe.
 
