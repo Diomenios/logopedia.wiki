@@ -123,7 +123,7 @@ La requête *https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant 
 
 **Insérer une image**
 
-##/mots
+##<u>/mots</u>
 
 Permet de récupérer la liste des mots associés à un tyoe d'image.
 
