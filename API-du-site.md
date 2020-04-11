@@ -4,7 +4,7 @@
 
 C'est simple, il suffit de taper l'url de l'api du site : **http://51.178.41.115/api**, puis d'ajouter la commande que vous désirez utiliser.
 
-# Liste des commandes disponibles 
+# Liste des commandes disponibles
 
 ## /image_nom
 
@@ -52,9 +52,9 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant 
+*https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/images.png|images]]
 
 ## /classes
 
@@ -62,11 +62,11 @@ Permet de récupérer la liste de toutes les classes d'images existantes, ainsi 
 
 #### Paramètres :
 
-Aucuns paramètres n'est demandé 
+Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/classes* renverra l'objet JSON suivant 
+*https://51.178.41.115/api/classes* renverra l'objet JSON suivant
 
 **Insérer une image**
 
@@ -76,11 +76,11 @@ Permet de récupérer la liste de toutes les difficultés d'exercices existantes
 
 #### Paramètres :
 
-Aucuns paramètres n'est demandé 
+Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant 
+*https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant
 
 **Insérer une image**
 
@@ -90,11 +90,11 @@ Permet de récupérer la liste de toutes les longueurs d'exercice existantes
 
 #### Paramètres :
 
-Aucuns paramètres n'est demandé 
+Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant 
+*https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant
 
 **Insérer une image**
 
@@ -108,7 +108,7 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant 
+*https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant
 
 **Insérer une image**
 
@@ -116,13 +116,13 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'elle impose à l'exercice.
 
-#### Paramètres : 
+#### Paramètres :
 
 * **nombre_mots** :  Le nombre de mots impliqué par la difficulté.
 
-#### Exemple d'utilisation : 
+#### Exemple d'utilisation :
 
-*https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant 
+*https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant
 
 **Insérer une image**
 
@@ -130,11 +130,11 @@ Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'el
 
 Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
 
-#### Paramètres : 
+#### Paramètres :
 
 * **classe_id** : L'id de la classe dont on veut retrouver le nom.
 
-#### Exemple d'utilisation : 
+#### Exemple d'utilisation :
 
 *https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant
 
@@ -144,11 +144,11 @@ Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
 
 Permet de récupérer la liste des mots associés à un tyoe d'image.
 
-#### Paramètres : 
+#### Paramètres :
 
 * **type** : L'id du type pour lequel on veut récupérer les mots.
 
-#### Exemple d'utilisation : 
+#### Exemple d'utilisation :
 
 *https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant
 
@@ -158,11 +158,11 @@ Permet de récupérer la liste des mots associés à un tyoe d'image.
 
 Permet de récupérer la somme des images disponible pour une classe.
 
-#### Paramètres : 
+#### Paramètres :
 
 * **classe** : L'id de la classe dont on veut connaître le nombre d'images.  
 
-#### Exemple d'utilisation : 
+#### Exemple d'utilisation :
 
 *https://51.178.41.115/api/somme_images?classe=1* renverra l'objet JSON suivant
 
