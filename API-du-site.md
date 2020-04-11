@@ -68,7 +68,7 @@ Aucuns paramètres n'est demandé
 
 *https://51.178.41.115/api/classes* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/classes.png|classes]]
 
 ## /difficultes
 
@@ -82,7 +82,7 @@ Aucuns paramètres n'est demandé
 
 *https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/difficultes.png|difficultes]]
 
 ## /longueurs
 
@@ -110,7 +110,7 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 *https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/images.png|images]]
 
 ## /select_difficulte
 
@@ -124,7 +124,7 @@ Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'el
 
 *https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/select_difficulte.png|select_difficulte]]
 
 ## /select_classe
 
@@ -138,7 +138,7 @@ Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
 
 *https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/select_classe.png|select_classe]]
 
 ## /mots
 
@@ -152,7 +152,7 @@ Permet de récupérer la liste des mots associés à un tyoe d'image.
 
 *https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant
 
-**Insérer une image**
+[[/images/mots.png|mots]]
 
 ## /somme_images
 
