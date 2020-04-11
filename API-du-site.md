@@ -52,8 +52,8 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant
-
+La requête *https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant :
+ 
 [[/images/images.png|images]]
 
 ## /classes
@@ -66,7 +66,7 @@ Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/classes* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/classes* renverra l'objet JSON suivant :
 
 [[/images/classes.png|classes]]
 
@@ -80,7 +80,7 @@ Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant : 
 
 [[/images/difficultes.png|difficultes]]
 
@@ -94,7 +94,7 @@ Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant :
 
 **Insérer une image**
 
@@ -108,7 +108,7 @@ Permet de récupérer la liste complète des GUIDs des images appartenant à une
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant :
 
 [[/images/images.png|images]]
 
@@ -122,7 +122,7 @@ Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'el
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant :
 
 [[/images/select_difficulte.png|select_difficulte]]
 
@@ -136,7 +136,7 @@ Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant :
 
 [[/images/select_classe.png|select_classe]]
 
@@ -150,7 +150,7 @@ Permet de récupérer la liste des mots associés à un tyoe d'image.
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant :
 
 [[/images/mots.png|mots]]
 
@@ -164,6 +164,6 @@ Permet de récupérer la somme des images disponible pour une classe.
 
 #### Exemple d'utilisation :
 
-*https://51.178.41.115/api/somme_images?classe=1* renverra l'objet JSON suivant
+La requête *https://51.178.41.115/api/somme_images?classe=1* renverra l'objet JSON suivant :
 
 **Insérer une image**
