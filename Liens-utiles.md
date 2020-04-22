@@ -2,6 +2,8 @@
 
 * [Cahier des charges](https://fr.overleaf.com/project/5e42adcc319bbb00015abaeb)
 
+* [Trello](https://trello.com/b/roYBty0f/organisation-g%C3%A9n%C3%A9rale)
+ 
 # Documentation
 
 * [Avantages d'une fusion Apache/NodeJS](https://linuxtogether.org/configuring-reverse-proxy-for-node-using-apache-mod-proxy/)
