@@ -295,8 +295,7 @@ Permet de ajouter de resultat dans la Database
 
 #### Exemple d'utilisation :
 
-La requête *https://51.178.41.115/api/add_Resultats?numero_patient=<patient_number>&resultat_image=<resultat>&nombre_image=<number_of_sequence>&"+
-                  "feedback=<image_feedback>&date_activite=<date>&id_activites=<activity_id>* renverra l'objet JSON suivant :
+La requête *https://51.178.41.115/api/add_Resultats?numero_patient=<patient_number>&resultat_image=<resultat>&nombre_image=<number_of_sequence>&feedback=<image_feedback>&date_activite=<date>&id_activites=<activity_id>* renverra l'objet JSON suivant :
 
 **Insérer une image**
 
@@ -380,8 +379,7 @@ Permet de ajouter d'une description d'activite
 
 #### Exemple d'utilisation :
 
-La requête *https://51.178.41.115/api/admin/add_DescriptionActivites?admin_user=<username>&admin_password=<user_password>&activite_url=<activity_url>" +
-                    "&activite_nom=<activity_name&description=<activity_description>* renverra l'objet JSON suivant :
+La requête *https://51.178.41.115/api/admin/add_DescriptionActivites?admin_user=<username>&admin_password=<user_password>&activite_url=<activity_url>&activite_nom=<activity_name&description=<activity_description>* renverra l'objet JSON suivant :
 
 **Insérer une image**
 
