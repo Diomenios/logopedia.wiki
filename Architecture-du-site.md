@@ -8,4 +8,3 @@ Nous avons contruit notre architecture en prenant pour base une architecture cla
 
 ## Architecture de notre Site-Web
 
-
