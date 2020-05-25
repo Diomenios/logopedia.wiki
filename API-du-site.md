@@ -25,6 +25,13 @@
 * [admin/add_Mots](#adminadd_Mots)
 * [admin/add_Types](#adminadd_Types)
 * [admin/add_Users](#adminadd_Users)
+* [admin/delete_Classes](#admindelete_Classes)
+* [admin/delete_DescriptionActivites](#admindelete_DescriptionActivites)
+* [admin/delete_Difficultes](#admindelete_Difficultes)
+* [admin/delete_Longueurs](#admindelete_Longueurs)
+* [admin/delete_Mots](#admindelete_Mots)
+* [admin/delete_Types](#admindelete_Types)
+* [admin/delete_Users](#admindelete_Users)
 * [admin/tables-name](#admintables_name)
 * [admin/table_columns_x](#admintable_columns_x)
 * [admin/table_x](#admintable_x)
@@ -484,6 +491,138 @@ La requête *https://51.178.41.115/api/admin/add_Users?admin_user=<username>&adm
 
 **Insérer une image**
 
+## /admin/delete_Classes
+
+Permet suppresion d'une classe
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **classe_id** : nom du type
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/delete_Classes?admin_user=<username>&admin_password=<user_password>&classe_id=<elem_id>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/delete_DescriptionActivites
+
+Permet suppresion de la description d'une activite
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **activite_id** : numero id de la description de l'activité
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/delete_DescriptionActivites?admin_user=<username>&admin_password=<user_password>&activite_id=<activity_id>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/delete_Difficultes
+
+Permet suppresion d'une difficulte
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **nom** : nom de la difficulté
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/delete_Difficultes?admin_user=<username>&admin_password=<user_password>&nom=<difficulty_name>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/delete_Longueurs
+
+Permet suppresion d'une longueur d'activite
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **nom** : nom de la longueur
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/delete_Longueurs?admin_user=<username>&admin_password=<user_password>&nom=<length_name>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/delete_Mots
+
+Permet suppresion d'un mot
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **mot_id** : numero id du nom
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/delete_Mots?admin_user=<username>&admin_password=<user_password>&mot_id=<mot_id>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/delete_Types
+
+Permet suppresion d'un type
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **type_id** : numero id du type
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/delete_Types?admin_user=<username>&admin_password=<user_password>&type_id=<type_id>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/delete_Users
+
+Permet suppresion d'un utilisateur
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+* **user_id** : numero id de l'utilisateur
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/update_Users?admin_user=<username>&admin_password=<user_password>&user_id=<user_id>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
 
 ## /admin/tables_name
 
@@ -716,138 +855,5 @@ Permet mise a jour des donnees d'un utilisateur
 #### Exemple d'utilisation :
 
 La requête *https://51.178.41.115/api/admin/update_Users?admin_user=<username>&admin_password=<user_password>&user_name=<new_user_name>&password=<new_user_password>&root=<1(root)_or_0(casual)>&user_id=<user_id>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_Classes
-
-Permet suppresion d'une classe
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **classe_id** : nom du type
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/delete_Classes?admin_user=<username>&admin_password=<user_password>&classe_id=<elem_id>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_DescriptionActivites
-
-Permet suppresion de la description d'une activite
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **activite_id** : numero id de la description de l'activité
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/delete_DescriptionActivites?admin_user=<username>&admin_password=<user_password>&activite_id=<activity_id>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_Difficultes
-
-Permet suppresion d'une difficulte
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **nom** : nom de la difficulté
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/delete_Difficultes?admin_user=<username>&admin_password=<user_password>&nom=<difficulty_name>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_Longueurs
-
-Permet suppresion d'une longueur d'activite
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **nom** : nom de la longueur
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/delete_Longueurs?admin_user=<username>&admin_password=<user_password>&nom=<length_name>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_Mots
-
-Permet suppresion d'un mot
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **mot_id** : numero id du nom
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/delete_Mots?admin_user=<username>&admin_password=<user_password>&mot_id=<mot_id>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_Types
-
-Permet suppresion d'un type
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **type_id** : numero id du type
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/delete_Types?admin_user=<username>&admin_password=<user_password>&type_id=<type_id>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-
-## /admin/delete_Users
-
-Permet suppresion d'un utilisateur
-
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin
-
-* **admin_password** : mot de passe d'utilisateur de l'admin
-
-* **user_id** : numero id de l'utilisateur
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/update_Users?admin_user=<username>&admin_password=<user_password>&user_id=<user_id>* renverra l'objet JSON suivant :
 
 **Insérer une image**
