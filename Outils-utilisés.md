@@ -38,3 +38,16 @@ Logiciel de contrôle de version. Permet de tenir à jour un historique des diff
  Daemon manager de processus.  Permet d'aider à la gestion d'application, et assure que l'application restera fonctionnelle 24 heure sur 24.
 
 Nous l'avons utilisé sur notre VPS. pm2 est vraiment pratique car en cas de crash de l'application, il la relancera automatiquement. De plus, il permet aussi d'updater automatiquement le serveur lorsque son code source change.
+
+# Testing
+
+## Mocha.js + Chai.js
+
+MochaJS est un framework de testing pour Nodejs. ChaiJS est une librairie permettant de faire des tests de différentes natures sur du code Javascript. 
+
+Nous utilisons cette combinaison pour faire des tests unitaires permettant de vérifier les différentes fonctions composant notre serveur
+
+## RESTer
+
+Plugin Firefox permettant de tester les différentes requêtes d'une API REST.  
+
