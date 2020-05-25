@@ -1,10 +1,13 @@
 [[/images/diagramme_er.png|diagramme ER]]
+
 # Tables des Matières
-* [Les tables](#Les tables)
-* [Descriptif](#Descriptif des tables)
-* [Liens](#Liens entre les tables)
+
+* [Tables](#Tables)
+* [Descriptif des tables](#Descriptif)
+* [Liens entre les tables](#Liens)
 --------------------------------------------------------
-## Les tables
+## Tables
+
 Notre base de base donnée est composé de 10 tables
 * Mots
 * Classes
@@ -17,7 +20,8 @@ Notre base de base donnée est composé de 10 tables
 * Patients
 * Resultats
 --------------------------------------------------------
-## Descriptif des tables
+## Descriptif
+
 1. **Mots:** La table *Mots* regroupe l'ensemble des items et leur distracteurs.
 2. **Classes:** La table *Classes* regroupe les différentes catégories des éléments utilisé pour les tests.
 3. **Types:** La table *type* permet de faire le lien entre plusieurs tables afin que les différentes informations de différentes tables correspondent (cfr: [Le premier lien](#Le premier lien))
@@ -29,7 +33,7 @@ Notre base de base donnée est composé de 10 tables
 9. **Patients:** La table *Patients* regroupe toutes les informations liées aux différents patients.
 10. **Resultats:** La table *Resultats* contient toutes les informations concernant une tentative d'un test.
 --------------------------------------------------------
-## Liens entre les tables
+## Liens
 
 En observant le diagramme ER ont peut distingué deux groupes de lien entre différentes tables
 1. Types - Mots - Classes - Images
