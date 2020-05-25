@@ -44,7 +44,8 @@ La table *Patients* regroupe toutes les informations liées aux différents pati
 ### Resultats:
 La table *Resultats* contient toutes les informations concernant une tentative d'un test.
 ### News:
-La table *News* contient toutes les informations concernant les modifications et la version du site 
+La table *News* contient toutes les informations concernant les modifications et la version du site .
+##
 --------------------------------------------------------
 ## Liens
 
