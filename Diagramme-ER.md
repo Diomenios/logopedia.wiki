@@ -1,8 +1,8 @@
 [[/images/diagramme_er.png|diagramme ER]]
 # Tables des Matières
-* [Les tables](#Les tables)
-* [Descriptif des tables](#Descriptif des tables)
-* [Liens entre les tables](#Liens entre les tables)
+* [Tables](#Les tables)
+* [Descriptif](#Descriptif des tables)
+* [Liens](#Liens entre les tables)
 --------------------------------------------------------
 ## Les tables
 Notre base de base donnée est composé de 10 tables
