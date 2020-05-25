@@ -22,16 +22,27 @@ Notre base de base donnée est composée de 10 tables
 --------------------------------------------------------
 ## Descriptif
 
-1. **Mots:** La table *Mots* regroupe l'ensemble des items et leur distracteurs.
-2. **Classes:** La table *Classes* regroupe les différentes catégories des éléments utilisés pour les tests.
-3. **Types:** La table *type* permet de faire le lien entre plusieurs tables afin que les différentes informations de différentes tables correspondent (cfr: [Le premier lien](#Le premier lien))
-4. **Images:** La table *Images* contient l'ensemble des liens des différentes images employées lors des tests.
-5. **DescriptionActivites:** La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différents tests.
-6. **Users:** La table *User* contient toutes les informations utiles pour la partie connexion du site.
-7. **Difficultes** La table *Difficultes* contient les paramètres qui permet d'associer la difficulté au nombre de mots utilisés pour les tests 
-8. **Longueurs** La table *Longueurs* contient les paramètres qui permet d'indiquer le nombre d'images utilisées pour les tests.
-9. **Patients:** La table *Patients* regroupe toutes les informations liées aux différents patients.
-10. **Resultats:** La table *Resultats* contient toutes les informations concernant une tentative d'un test.
+### Mots:
+La table *Mots* regroupe l'ensemble des items et leur distracteurs.
+### Classes:
+La table *Classes* regroupe les différentes catégories des éléments utilisés pour les tests.
+### Types: 
+La table *type* permet de faire le lien entre plusieurs tables afin que les différentes informations de différentes tables correspondent.  (cfr: [Liens entre les tables](#Liens))
+### Images:
+La table *Images* contient l'ensemble des liens des différentes images employées lors des tests.
+### DescriptionActivites:
+La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différents tests.
+### Users:
+La table *User* contient toutes les informations utiles pour la partie connexion du site.
+### Difficultes: 
+La table *Difficultes* contient les paramètres qui permet d'associer la difficulté au nombre de mots utilisés pour les tests 
+### Longueurs:
+La table *Longueurs* contient les paramètres qui permet d'indiquer le nombre d'images utilisées pour les tests.
+### Patients:
+La table *Patients* regroupe toutes les informations liées aux différents patients.
+### Resultats:
+La table *Resultats* contient toutes les informations concernant une tentative d'un test.
+## 
 --------------------------------------------------------
 ## Liens
 
@@ -40,6 +51,8 @@ En observant le diagramme ER ont peut distinguer deux groupes de lien entre diff
 2. Patients - Resultats -  DescriptionActivites
 
 * Le premier lien
+Le lien commun entre ces différentes tables et la tables *types* puisqu'elle permet d'associer plusieurs tables entre elles grâce aux champs *classe_id* et *type_id*.
+Cela permet que les images soient associées avec la bonne série de mots 
 [[/images/diagramme_er_lien1.png|diagramme ER]]
 
 * Le deuxième lien permet d'associer *les résultats* à un patient via le champ *numero_patient*, il existe aussi un lien entre le champ *activite_id* et *id_activites* des tables *resultats* et *DescriptionActivites* qui permet de savoir à quelle activité correspond les résultats 
