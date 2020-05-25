@@ -18,16 +18,16 @@ Notre base de base donnée est composé de 10 tables
 * Resultats
 --------------------------------------------------------
 ## Descriptif des tables
-1. **Mots:** La table *Mots* regroupe l'ensemble des items et de leur distracteurs.
-2. **Classes:** La table *Classes* regroupe l'ensemble des catégories des différents éléments utilisé pour les test.
+1. **Mots:** La table *Mots* regroupe l'ensemble des items et leur distracteurs.
+2. **Classes:** La table *Classes* regroupe les différentes catégories des éléments utilisé pour les tests.
 3. **Types:** 
 4. **Images:** La table *Images* contient l'ensemble des liens des différentes images employées lors des tests.
-5. **DescriptionActivites:** La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différents tests
-6. **Users:** La table *User* contient toutes les information utilisé pour la partie connexion du site
-7. **Difficultes** La table *Difficultes* contient les paramètres qui permet d'indiquer le nombre de mots utilisés pour les test 
-8. **Longueurs** La table *Longueurs* contient les paramètres qui permet d'indiquer le nombre d'images utilisées pour les test 
-9. **Patients:** La table *Patients* regroupe toutes les informations liées aux différents patients
-10. **Resultats:** La table *Resultats* contient toutes les informations concernant une tentative d'un test
+5. **DescriptionActivites:** La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différents tests.
+6. **Users:** La table *User* contient toutes les informations utiles pour la partie connexion du site.
+7. **Difficultes** La table *Difficultes* contient les paramètres qui permet d'associé la difficulté au nombre de mots utilisés pour les tests 
+8. **Longueurs** La table *Longueurs* contient les paramètres qui permet d'indiquer le nombre d'images utilisées pour les tests.
+9. **Patients:** La table *Patients* regroupe toutes les informations liées aux différents patients.
+10. **Resultats:** La table *Resultats* contient toutes les informations concernant une tentative d'un test.
 --------------------------------------------------------
 ## Liens entre les tables
 
