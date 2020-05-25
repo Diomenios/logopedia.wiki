@@ -1,8 +1,8 @@
 [[/images/diagramme_er.png|diagramme ER]]
 # Tables des Matières
-* [Les tables](#tables)
-* [Descriptif des tables](#descriptif)
-* [Liens entre les tables](#liens)
+* [Les tables](#Les tables)
+* [Descriptif des tables](#Descriptif des tables)
+* [Liens entre les tables](#Liens entre les tables)
 --------------------------------------------------------
 ## Les tables
 Notre base de base donnée est composé de 10 tables
@@ -20,7 +20,7 @@ Notre base de base donnée est composé de 10 tables
 ## Descriptif des tables
 1. **Mots:** La table *Mots* regroupe l'ensemble des items et leur distracteurs.
 2. **Classes:** La table *Classes* regroupe les différentes catégories des éléments utilisé pour les tests.
-3. **Types:** La table *type* permet de faire le lien entre plusieurs tables afin que les différentes informations de différentes tables correspondent (cfr: [Le premier lien](#Le_premier_lien))
+3. **Types:** La table *type* permet de faire le lien entre plusieurs tables afin que les différentes informations de différentes tables correspondent (cfr: [Le premier lien](#Le premier lien))
 4. **Images:** La table *Images* contient l'ensemble des liens des différentes images employées lors des tests.
 5. **DescriptionActivites:** La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différents tests.
 6. **Users:** La table *User* contient toutes les informations utiles pour la partie connexion du site.
