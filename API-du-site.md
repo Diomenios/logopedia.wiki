@@ -1,26 +1,23 @@
 # Table des matières
+* [activites-list](#activites_list)
+* [addOrConfirmUser](#addOrConfirmUser)
+* [add-Resultats](#add_Resultats)
+* [categorie-random-images](#categorie_random_images)
 * [Classes](#classes)
 * [Classe-images](#classe_images)
 * [Difficultes](#difficultes)
+* [first-root-user](#first_root_user)
 * [Image](#image)
 * [Images](#images)
 * [Image-nom](#image_nom)
 * [Image-path](#image_path)
 * [Longueurs](#longueurs)
 * [Mots](#mots)
+* [patients](#patients)
+* [resultats](#resultats)
 * [Select-classe](#select_classe)
 * [Select-difficulte](#select_difficulte)
 * [Somme-images](#somme_images)
-* [activites-list](#activites_list)
-* [resultats](#resultats)
-* [patients](#patients)
-* [categorie-random-images](#categorie_random_images)
-* [first-root-user](#first_root_user)
-* [addOrConfirmUser](#addOrConfirmUser)
-* [add-Resultats](#add_Resultats)
-* [admin/tables-name](#admin/tables_name)
-* [admin/table_x](#admin/table_x)
-* [admin/table_columns_x](#admin/table_columns_x)
 * [admin/add_Classes](#admin/add_Classes)
 * [admin/add_DescriptionActivites](#admin/add_DescriptionActivites)
 * [admin/add_Difficultes](#admin/add_Difficultes)
@@ -28,8 +25,16 @@
 * [admin/add_Mots](#admin/add_Mots)
 * [admin/add_Types](#admin/add_Types)
 * [admin/add_Users](#admin/add_Users)
+* [admin/tables-name](#admin/tables_name)
+* [admin/table_columns_x](#admin/table_columns_x)
+* [admin/table_x](#admin/table_x)
 * [admin/update_Classes](#admin/update_Classes)
 * [admin/update_DescriptionActivites](#admin/update_DescriptionActivites)
+* [admin/update_Difficultes](#admin/update_Difficultes)
+* [admin/update_Longueurs](#admin/update_Longueurs)
+* [admin/update_Mots](#admin/update_Mots)
+* [admin/update_Types](#admin/update_Types)
+* [admin/update_Users](#admin/update_Users)
 
 # Comment utiliser l'API ?
 
@@ -37,175 +42,13 @@ C'est simple, il suffit de taper l'url de l'api du site : **https://51.178.41.11
 
 # Liste des commandes disponibles
 
-## /classes
-
-Permet de récupérer la liste de toutes les classes d'images existantes, ainsi que leur id.
-
-#### Paramètres :
-
-Aucuns paramètres n'est demandé
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/classes* renverra l'objet JSON suivant :
-
-[[/images/classes.png|classes]]
-
-## /classe_images
-
-Permet de récupérer la liste complète des GUIDs des images appartenant à une classe à l'aide de l'id de la classe désirée.
-
-#### Paramètres :
-
-* **classe_id** : L'id de la classe pour laquelle on veut récupérer la liste d'images.
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant :
-
-[[/images/images.png|images]]
-
-## /difficultes
-
-Permet de récupérer la liste de toutes les difficultés d'exercices existantes
-
-#### Paramètres :
-
-Aucuns paramètres n'est demandé
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant : 
-
-[[/images/difficultes.png|difficultes]]
-
-## /image
-
-Permet de récupérer une image, à l'aide de son GUID, le nom qu'il lui a été donné automatiquement lorsqu'elle a été importée sur le site.
-
-#### Paramètres :
-
-* **guid** : Le GUID de l'image, son nom dans le dossier ***public/images***
-
-#### Exemple d'utilisation :
-
-*https://51.178.41.115/api/image?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra l'image se trouvant dans le dossier ***public/images***, à savoir un magnifique chien.
-
-## /images
-
-Permet de récupérer la liste complète des GUIDs des images appartenant à une classe.
-
-#### Paramètres :
-
-* **classe** : Le nom de la classe pour laquelle on veut récupérer la liste d'images
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant :
- 
-[[/images/images.png|images]]
-
-## /image_nom
-
-Permet de récupérer une image, à l'aide du nom d'origine de celle-ci.
-
-#### Paramètres :
-
-* **nom** : Le nom d'origine de l'image
-
-#### Exemple d'utilisation :
-
-*https://51.178.41.115/api/image_nom?nom=chat1.jpg* => renvoie dans le navigateur l'image nommée ***chat1.jpg***.
-
-## /image_path
-
-Permet de récupérer le chemin complet d'une image du site, à l'aide de son GUID.
-
-#### Paramètres :
-
-* **guid** : Le GUID de l'image, son nom dans le dossier ***public/images***
-
-#### Exemple d'utilisation :
-
-*https://51.178.41.115/api/image_path?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra : /static/images/17098ad4-245b-5678-ac53-67c93eb378c3.jpg
-
-## /longueurs
-
-Permet de récupérer la liste de toutes les longueurs d'exercice existantes
-
-#### Paramètres :
-
-Aucuns paramètres n'est demandé
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-## /mots
-
-Permet de récupérer la liste des mots associés à un tyoe d'image.
-
-#### Paramètres :
-
-* **type** : L'id du type pour lequel on veut récupérer les mots.
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant :
-
-[[/images/mots.png|mots]]
-
-## /select_classe
-
-Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
-
-#### Paramètres :
-
-* **classe_id** : L'id de la classe dont on veut retrouver le nom.
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant :
-
-[[/images/select_classe.png|select_classe]]
-
-## /select_difficulte
-
-Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'elle impose à l'exercice.
-
-#### Paramètres :
-
-* **nombre_mots** :  Le nombre de mots impliqué par la difficulté.
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant :
-
-[[/images/select_difficulte.png|select_difficulte]]
-
-## /somme_images
-
-Permet de récupérer la somme des images disponible pour une classe.
-
-#### Paramètres :
-
-* **classe** : L'id de la classe dont on veut connaître le nombre d'images.  
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/somme_images?classe=1* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
 ## /activites_list
 
 Permet de recuperer la liste des descriptions d'activité
 
 #### Paramètres :
 
-Aucuns paramètres n'est demandé 
+Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
@@ -213,65 +56,6 @@ La requête *https://51.178.41.115/api/activites_list* renverra l'objet JSON sui
 
 **Insérer une image**
 
-## /resultats
-
-Permet d'inserer une image dans la DB
-
-#### Paramètres :
-
-Aucuns paramètres n'est demandé 
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/resultats* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-## /patients
-
-Permet de recuperer les patients
-
-#### Paramètres :
-
-Aucuns paramètres n'est demandé  
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/patients'* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-## /activites/categorie_random_images
-
-Permet de recuperer un nombre defini d'images de classe (categorie) random
-
-#### Paramètres :
-
-* **nombre** : un nombre defini d'images de classe (categorie) random 
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/activites/categorie_random_images* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-## /first_root_user
-
-Permet de se connecter à la DB
-
-#### Paramètres :
-
-* **pass_key** : clef de chiffrement
-
-* **username** : nom d'utilisateur 
-
-* **mot_de_passe** : mot de passe de l'utilisateur
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/first_root_user?validate=<pass_key>&user=<username>&password=<mot_de_passe>* renverra l'objet JSON suivant :
-
-**Insérer une image**
 
 ## /addOrConfirmUser
 
@@ -281,7 +65,7 @@ Permet d'ajouter ou confirmer un utilisateur
 
 * **patient_name** : nom du patient
 
-* **patient_prenom** : prenom du patient 
+* **patient_prenom** : prenom du patient
 
 * **patient_email** : mail du patient
 
@@ -293,6 +77,7 @@ La requête *https://51.178.41.115/api/addOrConfirmUser?nom=<patient_name>&preno
 
 **Insérer une image**
 
+
 ## /add_Resultats
 
 Permet de ajouter de resultat dans la Database
@@ -301,9 +86,9 @@ Permet de ajouter de resultat dans la Database
 
 * **patient_number** : numero du patient
 
-* **resultat** : 
+* **resultat** :
 
-* **number_of_sequence** : nombre d'image 
+* **number_of_sequence** : nombre d'image
 
 * **resultat** : résultat
 
@@ -319,53 +104,244 @@ La requête *https://51.178.41.115/api/add_Resultats?numero_patient=<patient_num
 
 **Insérer une image**
 
-## /admin/tables_name
 
-Permet de recuperer les noms des tables 
+## /classes
 
-#### Paramètres :
-
-* **admin_user** : nom d'utilisateur de l'admin 
-
-* **admin_password** : mot de passe d'utilisateur de l'admin 
-
-#### Exemple d'utilisation :
-
-La requête *https://51.178.41.115/api/admin/tables_name?admin_user=<username>&admin_password=<user_password>* renverra l'objet JSON suivant :
-
-**Insérer une image**
-
-## /admin/table_x
-
-Permet de recuperer les donnees d'une table
+Permet de récupérer la liste de toutes les classes d'images existantes, ainsi que leur id.
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
-
-* **admin_password** : mot de passe d'utilisateur de l'admin 
+Aucuns paramètres n'est demandé
 
 #### Exemple d'utilisation :
 
-La requête *https://51.178.41.115/api/admin/table_x?admin_user=<username>&admin_password=<user_password>&table=<table_name>* renverra l'objet JSON suivant :
+La requête *https://51.178.41.115/api/classes* renverra l'objet JSON suivant :
 
-**Insérer une image**
+[[/images/classes.png|classes]]
 
-## /admin/table_columns_x
 
-Permet de recuperer les donnees d'une colonne dans un table
+## /classe_images
+
+Permet de récupérer la liste complète des GUIDs des images appartenant à une classe à l'aide de l'id de la classe désirée.
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
-
-* **admin_password** : mot de passe d'utilisateur de l'admin  
+* **classe_id** : L'id de la classe pour laquelle on veut récupérer la liste d'images.
 
 #### Exemple d'utilisation :
 
-La requête *https://51.178.41.115/api/admin/table_column_x?admin_user=<username>&admin_password=<user_password>&table=<table_name>* renverra l'objet JSON suivant :
+La requête *https://51.178.41.115/api/classe_images?classe_id=1* renverra l'objet JSON suivant :
+
+[[/images/images.png|images]]
+
+
+## /difficultes
+
+Permet de récupérer la liste de toutes les difficultés d'exercices existantes
+
+#### Paramètres :
+
+Aucuns paramètres n'est demandé
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/difficultes* renverra l'objet JSON suivant :
+
+[[/images/difficultes.png|difficultes]]
+
+
+## /first_root_user
+
+Permet de se connecter à la DB
+
+#### Paramètres :
+
+* **pass_key** : clef de chiffrement
+
+* **username** : nom d'utilisateur
+
+* **mot_de_passe** : mot de passe de l'utilisateur
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/first_root_user?validate=<pass_key>&user=<username>&password=<mot_de_passe>* renverra l'objet JSON suivant :
 
 **Insérer une image**
+
+
+## /image
+
+Permet de récupérer une image, à l'aide de son GUID, le nom qu'il lui a été donné automatiquement lorsqu'elle a été importée sur le site.
+
+#### Paramètres :
+
+* **guid** : Le GUID de l'image, son nom dans le dossier ***public/images***
+
+#### Exemple d'utilisation :
+
+*https://51.178.41.115/api/image?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra l'image se trouvant dans le dossier ***public/images***, à savoir un magnifique chien.
+
+
+## /images
+
+Permet de récupérer la liste complète des GUIDs des images appartenant à une classe.
+
+#### Paramètres :
+
+* **classe** : Le nom de la classe pour laquelle on veut récupérer la liste d'images
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/images?classe=animaux* renverra l'objet JSON suivant :
+
+[[/images/images.png|images]]
+
+
+## /image_nom
+
+Permet de récupérer une image, à l'aide du nom d'origine de celle-ci.
+
+#### Paramètres :
+
+* **nom** : Le nom d'origine de l'image
+
+#### Exemple d'utilisation :
+
+*https://51.178.41.115/api/image_nom?nom=chat1.jpg* => renvoie dans le navigateur l'image nommée ***chat1.jpg***.
+
+
+## /image_path
+
+Permet de récupérer le chemin complet d'une image du site, à l'aide de son GUID.
+
+#### Paramètres :
+
+* **guid** : Le GUID de l'image, son nom dans le dossier ***public/images***
+
+#### Exemple d'utilisation :
+
+*https://51.178.41.115/api/image_path?guid=17098ad4-245b-5678-ac53-67c93eb378c3.jpg* renverra : /static/images/17098ad4-245b-5678-ac53-67c93eb378c3.jpg
+
+
+## /longueurs
+
+Permet de récupérer la liste de toutes les longueurs d'exercice existantes
+
+#### Paramètres :
+
+Aucuns paramètres n'est demandé
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/longueurs* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /mots
+
+Permet de récupérer la liste des mots associés à un tyoe d'image.
+
+#### Paramètres :
+
+* **type** : L'id du type pour lequel on veut récupérer les mots.
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/mots?type=1* renverra l'objet JSON suivant :
+
+[[/images/mots.png|mots]]
+
+
+## /patients
+
+Permet de recuperer les patients
+
+#### Paramètres :
+
+Aucuns paramètres n'est demandé  
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/patients'* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /resultats
+
+Permet d'inserer une image dans la DB
+
+#### Paramètres :
+
+Aucuns paramètres n'est demandé
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/resultats* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /select_classe
+
+Permet de récupérer le nom d'une classe à l'aide de l'id de celle-ci.
+
+#### Paramètres :
+
+* **classe_id** : L'id de la classe dont on veut retrouver le nom.
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/select_classe?classe_id=1* renverra l'objet JSON suivant :
+
+[[/images/select_classe.png|select_classe]]
+
+
+## /select_difficulte
+
+Permet de récupérer le nom d'une difficulte, à l'aide du nombre de mots qu'elle impose à l'exercice.
+
+#### Paramètres :
+
+* **nombre_mots** :  Le nombre de mots impliqué par la difficulté.
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/select_difficulte?nombre_mots=5* renverra l'objet JSON suivant :
+
+[[/images/select_difficulte.png|select_difficulte]]
+
+
+## /somme_images
+
+Permet de récupérer la somme des images disponible pour une classe.
+
+#### Paramètres :
+
+* **classe** : L'id de la classe dont on veut connaître le nombre d'images.  
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/somme_images?classe=1* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /activites/categorie_random_images
+
+Permet de recuperer un nombre defini d'images de classe (categorie) random
+
+#### Paramètres :
+
+* **nombre** : un nombre defini d'images de classe (categorie) random
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/activites/categorie_random_images* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
 
 ## /admin/add_Classes
 
@@ -375,15 +351,16 @@ Permet de ajouter d'une classe
 
 * **classe_nom** : nom de la classe ajouté
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
-* **admin_password** : mot de passe d'utilisateur de l'admin 
+* **admin_password** : mot de passe d'utilisateur de l'admin
 
 #### Exemple d'utilisation :
 
 La requête *https://51.178.41.115* renverra l'objet JSON suivant :
 
 **Insérer une image**
+
 
 ## /admin/add_DescriptionActivites
 
@@ -393,15 +370,16 @@ Permet de ajouter d'une description d'activite
 
 * **description** : description de l'activité
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
-* **admin_password** : mot de passe d'utilisateur de l'admin 
+* **admin_password** : mot de passe d'utilisateur de l'admin
 
 #### Exemple d'utilisation :
 
 La requête *https://51.178.41.115/api/admin/add_DescriptionActivites?admin_user=<username>&admin_password=<user_password>&activite_url=<activity_url>&activite_nom=<activity_name&description=<activity_description>* renverra l'objet JSON suivant :
 
 **Insérer une image**
+
 
 ## /admin/add_Difficultes
 
@@ -411,15 +389,16 @@ Permet de ajouter d'une difficulté
 
 * **nombre_mots** : nombre de mots pour une activité
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
-* **admin_password** : mot de passe d'utilisateur de l'admin 
+* **admin_password** : mot de passe d'utilisateur de l'admin
 
 #### Exemple d'utilisation :
 
 La requête *https://51.178.41.115/api/admin/add_Difficultes?user=<username>&password=<user_password>&nom=<difficulty_name>&nombre_mots=<number_of_words>* renverra l'objet JSON suivant :
 
 **Insérer une image**
+
 
 ## /admin/add_Longueurs
 
@@ -429,9 +408,9 @@ Permet de ajouter d'une longueur d'activite
 
 * **nombre_images** : nombre d'image pour une activité
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
-* **admin_password** : mot de passe d'utilisateur de l'admin 
+* **admin_password** : mot de passe d'utilisateur de l'admin
 
 #### Exemple d'utilisation :
 
@@ -439,15 +418,16 @@ La requête *https://51.178.41.115/api/admin/add_Longueurs?admin_user=<username>
 
 **Insérer une image**
 
+
 ## /admin/add_Mots
 
 Permet de ajouter d'un mot
 
-#### Paramètres : 
+#### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
-* **admin_password** : mot de passe d'utilisateur de l'admin 
+* **admin_password** : mot de passe d'utilisateur de l'admin
 
 * **mot** : mot
 
@@ -467,13 +447,13 @@ Permet de ajouter d'un type
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin  
 
-* **type_nom** : nom du type 
+* **type_nom** : nom du type
 
-* **classe_id** : numero id du type 
+* **classe_id** : numero id du type
 
 #### Exemple d'utilisation :
 
@@ -481,13 +461,14 @@ La requête *https://51.178.41.115/api/admin/add_Types?admin_user=<username>&adm
 
 **Insérer une image**
 
+
 ## /admin/add_Users
 
 Permet de ajouter d'un user (admin ou non)
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin  
 
@@ -495,7 +476,7 @@ Permet de ajouter d'un user (admin ou non)
 
 * **password** : mot de passe d'utilisateur   
 
-* **root** : root(admin) ou pas 
+* **root** : root(admin) ou pas
 
 #### Exemple d'utilisation :
 
@@ -503,19 +484,71 @@ La requête *https://51.178.41.115/api/admin/add_Users?admin_user=<username>&adm
 
 **Insérer une image**
 
+
+## /admin/tables_name
+
+Permet de recuperer les noms des tables
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/tables_name?admin_user=<username>&admin_password=<user_password>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/table_columns_x
+
+Permet de recuperer les donnees d'une colonne dans un table
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin  
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/table_column_x?admin_user=<username>&admin_password=<user_password>&table=<table_name>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
+## /admin/table_x
+
+Permet de recuperer les donnees d'une table
+
+#### Paramètres :
+
+* **admin_user** : nom d'utilisateur de l'admin
+
+* **admin_password** : mot de passe d'utilisateur de l'admin
+
+#### Exemple d'utilisation :
+
+La requête *https://51.178.41.115/api/admin/table_x?admin_user=<username>&admin_password=<user_password>&table=<table_name>* renverra l'objet JSON suivant :
+
+**Insérer une image**
+
+
 ## /admin/update_Classes
 
 Permet de mise a jour d'une classe
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin  
 
-* **classe_nom** : nom de la classe 
+* **classe_nom** : nom de la classe
 
-* **classe_id** : numero id de la classe 
+* **classe_id** : numero id de la classe
 
 #### Exemple d'utilisation :
 
@@ -523,13 +556,14 @@ La requête *https://51.178.41.115/api/admin/update_Classes?admin_user=<username
 
 **Insérer une image**
 
+
 ## /admin/update_DescriptionActivites
 
 Permet mise à jour d'une description d'activité
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin   
 
@@ -547,17 +581,18 @@ La requête *https://51.178.41.115/api/admin/update_DescriptionActivites?admin_u
 
 **Insérer une image**
 
+
 ## /admin/update_Difficultes
 
 Permet mise a jour de la difficulte
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
-* **nom** : nom de la difficulté 
+* **nom** : nom de la difficulté
 
 * **nombre_mots** : nombre de mot à changer
 
@@ -567,17 +602,18 @@ La requête *https://51.178.41.115/api/admin/update_Difficultes?admin_user=<user
 
 **Insérer une image**
 
+
 ## /admin/update_Longueurs
 
 Permet mise a jour de la longueur des activites
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
-* **nom** : nom de la longueur 
+* **nom** : nom de la longueur
 
 * **nombre_images** : nombre d'images pour la longueur de l'activité
 
@@ -587,19 +623,20 @@ La requête *https://51.178.41.115/api/admin/update_Longueurs?admin_user=<userna
 
 **Insérer une image**
 
+
 ## /admin/update_Mots
 
 Permet mise a jour d'un mot
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
-* **mot** : nom d'utilisateur de l'admin 
+* **mot** : nom d'utilisateur de l'admin
 
-* **distracteur** : 1(oui) ou 0(non) 
+* **distracteur** : 1(oui) ou 0(non)
 
 * **type_id** : numero id du type
 
@@ -611,13 +648,14 @@ La requête *https://51.178.41.115/api/admin/update_Mots?admin_user=<username>&a
 
 **Insérer une image**
 
+
 ## /admin/add_Patients
 
 Permet de recuperer
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -625,7 +663,7 @@ Permet de recuperer
 
 * **prenom** : prenom du patient
 
-* **email** : mail de l'email 
+* **email** : mail de l'email
 
 #### Exemple d'utilisation :
 
@@ -633,13 +671,14 @@ La requête *https://51.178.41.115/api/admin/add_Patients?admin_user=<username>&
 
 **Insérer une image**
 
+
 ## /admin/update_Types
 
 Permet mise a jour d'un type
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -655,13 +694,14 @@ La requête *https://51.178.41.115/api/admin/update_Types?admin_user=<username>&
 
 **Insérer une image**
 
+
 ## /admin/update_Users
 
 Permet mise a jour des donnees d'un utilisateur
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -669,7 +709,7 @@ Permet mise a jour des donnees d'un utilisateur
 
 * **password** : numero id de la classe
 
-* **root** : 1(oui) ou 0(non) 
+* **root** : 1(oui) ou 0(non)
 
 * **user_id** : numero id de l'utilisateur
 
@@ -679,13 +719,14 @@ La requête *https://51.178.41.115/api/admin/update_Users?admin_user=<username>&
 
 **Insérer une image**
 
+
 ## /admin/delete_Classes
 
 Permet suppresion d'une classe
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -697,13 +738,14 @@ La requête *https://51.178.41.115/api/admin/delete_Classes?admin_user=<username
 
 **Insérer une image**
 
+
 ## /admin/delete_DescriptionActivites
 
 Permet suppresion de la description d'une activite
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -715,13 +757,14 @@ La requête *https://51.178.41.115/api/admin/delete_DescriptionActivites?admin_u
 
 **Insérer une image**
 
+
 ## /admin/delete_Difficultes
 
 Permet suppresion d'une difficulte
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -733,13 +776,14 @@ La requête *https://51.178.41.115/api/admin/delete_Difficultes?admin_user=<user
 
 **Insérer une image**
 
+
 ## /admin/delete_Longueurs
 
 Permet suppresion d'une longueur d'activite
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -751,13 +795,14 @@ La requête *https://51.178.41.115/api/admin/delete_Longueurs?admin_user=<userna
 
 **Insérer une image**
 
+
 ## /admin/delete_Mots
 
 Permet suppresion d'un mot
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -769,13 +814,14 @@ La requête *https://51.178.41.115/api/admin/delete_Mots?admin_user=<username>&a
 
 **Insérer une image**
 
+
 ## /admin/delete_Types
 
 Permet suppresion d'un type
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
@@ -787,13 +833,14 @@ La requête *https://51.178.41.115/api/admin/delete_Types?admin_user=<username>&
 
 **Insérer une image**
 
+
 ## /admin/delete_Users
 
 Permet suppresion d'un utilisateur
 
 #### Paramètres :
 
-* **admin_user** : nom d'utilisateur de l'admin 
+* **admin_user** : nom d'utilisateur de l'admin
 
 * **admin_password** : mot de passe d'utilisateur de l'admin
 
