@@ -11,6 +11,26 @@
 * [Select-classe](#select_classe)
 * [Select-difficulte](#select_difficulte)
 * [Somme-images](#somme_images)
+* [activites-list](#activites_list)
+* [resultats](#resultats)
+* [patients](#patients)
+* [categorie-random-images](#categorie_random_images)
+* [first-root-user](#first_root_user)
+* [addOrConfirmUser](#addOrConfirmUser)
+* [add-Resultats](#add_Resultats)
+* [admin/tables-name](#admin/tables_name)
+* [admin/table_x](#admin/table_x)
+* [admin/table_columns_x](#admin/table_columns_x)
+* [admin/add_Classes](#admin/add_Classes)
+* [admin/add_DescriptionActivites](#admin/add_DescriptionActivites)
+* [admin/add_Difficultes](#admin/add_Difficultes)
+* [admin/add_Longueurs](#admin/add_Longueurs)
+* [admin/add_Mots](#admin/add_Mots)
+* [admin/add_Types](#admin/add_Types)
+* [admin/add_Users](#admin/add_Users)
+* [admin/update_Classes](#admin/update_Classes)
+* [admin/update_DescriptionActivites](#admin/update_DescriptionActivites)
+
 # Comment utiliser l'API ?
 
 C'est simple, il suffit de taper l'url de l'api du site : **http://51.178.41.115/api**, puis d'ajouter la commande que vous désirez utiliser.
