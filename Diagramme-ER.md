@@ -36,4 +36,7 @@ En observant le diagramme ER ont peut distingué deux groupes de lien entre diff
 2. Patients - Resultats -  DescriptionActivites
 
 * Le premier lien
+[[/images/diagramme_er_lien1.png|diagramme ER]]
+
 * Le deuxième lien permet d'associer *les résultats* à un patient via le champ *numero_patient*, il existe aussi un lien entre le champ *activite_id* et *id_activites* des tables *resultats* et *DescriptionActivites* qui permet de savoir à quelle activité correspond les résultats 
+[[/images/diagramme_er_lien2.png|diagramme ER]]
