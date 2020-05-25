@@ -19,6 +19,7 @@ Notre base de base donnée est composée de 10 tables
 * Longueurs
 * Patients
 * Resultats
+* News
 --------------------------------------------------------
 ## Descriptif
 
@@ -42,7 +43,8 @@ La table *Longueurs* contient les paramètres qui permet d'indiquer le nombre d'
 La table *Patients* regroupe toutes les informations liées aux différents patients.
 ### Resultats:
 La table *Resultats* contient toutes les informations concernant une tentative d'un test.
-## 
+### News:
+La table *News* contient toutes les informations concernant les modifications et la version du site 
 --------------------------------------------------------
 ## Liens
 
