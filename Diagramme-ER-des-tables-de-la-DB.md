@@ -1,5 +1,10 @@
 [[/images/QuickDBD-Pendu.png|diagramme ER]]
-
+# Tables des Matières
+* [Les tables](#tables)
+* [Descriptif des tables](#descriptif)
+* [Liens entre les tables](#liens)
+--------------------------------------------------------
+## Les tables
 Notre base de base donnée est composé de 10 tables
 * Mots
 * Classes
@@ -24,4 +29,4 @@ Notre base de base donnée est composé de 10 tables
 9. **Patients:** La table *Patients* regroupe toutes les informations liées aux différents patients
 10. **Resultats:** La table *Resultats* contient toutes les informations concernant une tentative d'un test
 --------------------------------------------------------
-## liens entre les tables
+## Liens entre les tables
