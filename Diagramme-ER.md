@@ -1,4 +1,4 @@
-[[/images/QuickDBD-Pendu.png|diagramme ER]]
+[[/images/diagramme_er.png|diagramme ER]]
 # Tables des Matières
 * [Les tables](#tables)
 * [Descriptif des tables](#descriptif)
