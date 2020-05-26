@@ -1,18 +1,10 @@
-# Rapport de projet
+# Gestion du projet
 
-* [Cahier des charges](https://fr.overleaf.com/project/5e42adcc319bbb00015abaeb)
+* [Cahier des charges(overleaf)](https://fr.overleaf.com/project/5e42adcc319bbb00015abaeb)
+
+* [Rapport sécurité(overleaf)](https://fr.overleaf.com/read/bmmhjbbncdfz)
 
 * [Trello](https://trello.com/b/roYBty0f/organisation-g%C3%A9n%C3%A9rale)
-
-## Clockify
-
-* [Développement back-end](https://clockify.me/projects/5ea00f648ba87075e206add3/)
-
-* [Développement front-end](https://clockify.me/projects/5ea00f371715b26d040e843e/)
-
-* [Management des applications](https://clockify.me/projects/5ea00f938ba87075e206ae6c/)
-
-* [Rapport](https://clockify.me/projects/5ea00fa3265d3c117c7376c4/)
  
 # Documentation
 
