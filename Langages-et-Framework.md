@@ -45,6 +45,6 @@ Et de plus il est facile à prendre en main et utilisé sur plusieurs plateforme
 Il s'agit d'un Framework utile  pour construire des applications web basées sur Node.js. C'est de fait le framework standard pour le développement de serveur en Node.js. 
 Il s'agit d'un serveur inspiré de Sinatra 4 dans le sens qu'il est relativement minimaliste tout en permettant d'étendre ses fonctionnalités via des plugins.
 
-**Choix:** Nous avons choisi ce framework en particulier car il est extrèmement simple à prendre en main.  De plus, son utilisation est très répandu.  Quant à la documentation, elle est facile à trouver, et bien faite. µ
+**Choix:** Nous avons choisi ce framework en particulier car il est extrèmement simple à prendre en main.  De plus, son utilisation est très répandu.  Quant à la documentation, elle est facile à trouver, et bien faite.
  
 source: https://fr.wikipedia.org/
