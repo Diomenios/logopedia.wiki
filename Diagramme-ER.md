@@ -32,7 +32,7 @@ La table *type* permet de faire le lien entre plusieurs tables afin que les diff
 ### Images:
 La table *Images* contient l'ensemble des liens des différentes images employées lors des tests.
 ### DescriptionActivites:
-La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différents tests.
+La table *DescriptionActivites* regroupe toutes les informations concernant les informations sur les différentes activtés.
 ### Users:
 La table *User* contient toutes les informations utiles pour la partie connexion du site.
 ### Difficultes: 
