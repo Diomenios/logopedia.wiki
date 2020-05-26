@@ -17,5 +17,14 @@ Ce framework est une collection d'outils utiles à la création du design (graph
 
 ## Backend:
 Pour la partie *Backend*, nous allons aborder le langage suivant: sql et les modules: node js et express js.
+### sql
+Il s'agit d'un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.
+### Node js
+
+
+
+### express js
+Il s'agit d'un framework utile  pour construire des applications web basées sur Node.js2. C'est de fait le framework standard pour le développement de serveur en Node.js3. 
+Il s'agit d'un serveur inspiré de Sinatra 4 dans le sens qu'il est relativement minimaliste tout en permettant d'étendre ses fonctionnalités via des plugins.
 
 source: https://fr.wikipedia.org/
