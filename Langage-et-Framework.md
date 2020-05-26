@@ -8,6 +8,8 @@ Langage de programmation qui permet de gérer la structure des différentes page
 ### Css
 Langage de programmation qui permet de gérer l'apparence des différentes pages de notre site
 ### Js
+Il s'agit d'un langage de programmation de scripts principalement employé dans les pages web interactives mais aussi pour les serveurs avec l'utilisation (par exemple) de Node.js. C'est un langage orienté objet à prototype, c'est-à-dire que les bases du langage et ses principales interfaces sont fournies par des objets qui ne sont pas des instances de classes, mais qui sont chacun équipés de constructeurs permettant de créer leurs propriétés, et notamment une propriété de prototypage qui permet de créer des objets héritiers personnalisés
+#
 --------
 ### Vue js
 Ce framework est utilisé pour construire des interfaces utilisateur et des applications web monopages.
@@ -24,7 +26,7 @@ Il s'agit d'un langage informatique normalisé servant à exploiter des bases de
 
 
 ### express js
-Il s'agit d'un framework utile  pour construire des applications web basées sur Node.js2. C'est de fait le framework standard pour le développement de serveur en Node.js3. 
+Il s'agit d'un framework utile  pour construire des applications web basées sur Node.js. C'est de fait le framework standard pour le développement de serveur en Node.js. 
 Il s'agit d'un serveur inspiré de Sinatra 4 dans le sens qu'il est relativement minimaliste tout en permettant d'étendre ses fonctionnalités via des plugins.
 
 source: https://fr.wikipedia.org/
