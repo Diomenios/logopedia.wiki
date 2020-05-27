@@ -4,7 +4,7 @@ Logopedia est un projet visant à développer un site pour aider les logopèdes.
 
 Si le projet vous intéresse, vous retrouverez ci-dessous un index reprenant une rapide description des pages composant ce wiki
 
-[Lien vers notre site ](https://51.178.41.115)
+[ **Lien vers notre site** ](https://51.178.41.115)
 
 ## Apache2
 
